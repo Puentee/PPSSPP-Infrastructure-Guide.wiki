@@ -15,7 +15,9 @@ pspunk's SOCOM guide repurposed for universal use. [[here](https://github.com/ps
 
 ![](https://media.discordapp.net/attachments/812478225417633863/836767575173759046/68747470733a2f2f692e6779617a6f2e636f6d2f343965356266376561363936363930353537393535643238336638386333.png?width=881&height=670)
 
-4. Enable Cheats in the System settings tab. Go back to the PPSSPP games list and right click the game. Click Cheats on the menu to the right and edit the cheat file. Notepad should open and paste the following:
+4. Enable Cheats in the System settings tab. Go back to the PPSSPP games list and right click the game. Click Cheats on the menu to the right and edit the cheat file.
+![](https://media.discordapp.net/attachments/812478225417633863/836771158392569876/unknown.png?width=1203&height=670) 
+Notepad should open and paste the following:
 
 #1up server
 
@@ -39,7 +41,7 @@ Make sure to enable the cheat.
 Double check the following settings in PPSSPP to ensure the games run smoothly:
 
 * Turn off Fast memory in system settings tab
-*Disable Alternative speed and Frame skipping in graphics tab
-*Bind only the original PSP buttons to your controller and disable any other bindings like Rapid-fire, Unthrottle, Speed toggle, Alt speed, and Rewind
+* Disable Alternative speed and Frame skipping in graphics tab
+* Bind only the original PSP buttons to your controller and disable any other bindings like Rapid-fire, Unthrottle, Speed toggle, Alt speed, and Rewind
 
 6. Launch the game and enter Infrastructure mode. Enter in a username and password for your login (for games that ask for credentials). You will use these credentials in the future to sign in to the server. Agree to the updated terms and save your login information.
